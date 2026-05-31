@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carta · La Seda Granollers</title>
+  <meta name="description" content="Carta del restaurante La Seda en Granollers. Una propuesta entre Oriente y Mediterráneo, marcada por la estación." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ----- Carta page ----- */
+    .carta-page { background: #F5F0E8; }
+
+    .carta-head {
+      padding: clamp(8rem, 14vw, 12rem) 0 clamp(3rem, 5vw, 4.5rem);
+      text-align: center;
+    }
+    .carta-head h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      letter-spacing: 0.04em;
+      line-height: 1;
+      color: #0F0F0F;
+      margin: 0;
+    }
+    .carta-head .wave {
+      display: block;
+      margin: 2rem auto 2.25rem;
+      color: #C9A961;
+    }
+    .carta-head .intro {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.15rem, 1.9vw, 1.45rem);
+      color: #4A4A4A;
+      max-width: 36rem;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+
+    /* Two-column layout — desktop */
+    .menu-cols {
+      display: flex;
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: flex-start;
+      padding-bottom: clamp(3rem, 6vw, 5rem);
+    }
+    .menu-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(3.5rem, 5vw, 5rem);
+      min-width: 0;
+    }
+
+    .cat {
+      position: relative;
+    }
+    .cat-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1.5rem;
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .cat-head h2 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+      letter-spacing: 0.01em;
+      color: #0F0F0F;
+      line-height: 1.1;
+      margin: 0;
+      text-transform: none;
+    }
+    .cat-illus {
+      width: 70px;
+      height: 70px;
+      flex-shrink: 0;
+      border: 1px solid #DDD4C0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--sans);
+      font-size: 0.58rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: #A89B7E;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.1;
+      padding: 0 4px;
+    }
+
+    .cat-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .cat-list li {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.15rem;
+      letter-spacing: 0;
+      color: #0F0F0F;
+      padding: 0.55rem 0;
+      line-height: 1.4;
+      border-bottom: 1px dotted rgba(15, 15, 15, 0.08);
+    }
+    .cat-list li:last-child { border-bottom: 0; }
+
+    .carta-foot {
+      text-align: center;
+      padding: clamp(3rem, 5vw, 5rem) 0 clamp(5rem, 8vw, 7rem);
+      border-top: 1px solid var(--line);
+    }
+    .carta-foot p {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: #4A4A4A;
+      margin: 0 0 0.5rem;
+      line-height: 1.5;
+    }
+    .carta-foot p + p { margin-top: 0.25rem; }
+    .carta-foot .foot-cta {
+      margin-top: 2.5rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Mobile: collapse to one column, flatten with display:contents,
+       reorder with `order` per spec */
+    @media (max-width: 900px) {
+      .menu-cols {
+        flex-direction: column;
+        gap: clamp(3rem, 6vw, 3.5rem);
+      }
+      .menu-col {
+        display: contents;
+      }
+      #cat-frios     { order: 1; }
+      #cat-calientes { order: 2; }
+      #cat-verdes    { order: 3; }
+      #cat-tapas     { order: 4; }
+      #cat-carnes    { order: 5; }
+      #cat-mar       { order: 6; }
+      #cat-dulce     { order: 7; }
+
+      .cat-illus { width: 60px; height: 60px; }
+      .cat-list li { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body class="carta-page" data-screen-label="02 Carta">
+
+  <!-- NAV -->
+  <nav class="nav" data-solid="true" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="nav-brand">La Seda</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#concepto">El restaurante</a></li>
+        <li><a href="carta.html" class="active">Carta</a></li>
+        <li><a href="index.html#info">Ubicación</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a class="nav-cta" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">Reservar</a>
+      <button class="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="index.html">Inicio</a>
+    <a href="index.html#concepto">El restaurante</a>
+    <a href="carta.html">Carta</a>
+    <a href="index.html#info">Ubicación</a>
+    <a href="contacto.html">Contacto</a>
+    <a class="btn btn-gold" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">Reservar</a>
+  </div>
+
+  <!-- HEAD -->
+  <header class="carta-head">
+    <div class="container">
+      <h1>Carta</h1>
+      <svg class="wave" width="84" height="14" viewBox="0 0 84 14" fill="none" aria-hidden="true">
+        <path d="M1 7 Q 11 1, 21 7 T 41 7 T 61 7 T 83 7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+      <p class="intro">Una propuesta entre Oriente y Mediterráneo, marcada por la estación y el producto cuidado.</p>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <section>
+    <div class="container">
+      <div class="menu-cols">
+
+        <!-- LEFT COLUMN -->
+        <div class="menu-col">
+
+          <!-- 1. Entrantes Fríos -->
+          <article class="cat reveal" id="cat-frios">
+            <div class="cat-head">
+              <h2>Entrantes fríos</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Jamón ibérico de bellota con coca de cristal</li>
+              <li>Carpaccio de ternera Black Angus</li>
+              <li>Steak tartar clásico</li>
+              <li>Tartar de salmón con aguacate</li>
+              <li>Tartar de atún rojo</li>
+            </ul>
+          </article>
+
+          <!-- 2. Entrantes Calientes -->
+          <article class="cat reveal" id="cat-calientes">
+            <div class="cat-head">
+              <h2>Entrantes calientes</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Risotto cremoso de setas y shiitake</li>
+              <li>Risotto de gamba roja y limón</li>
+              <li>Macarrones a la boloñesa «La Seda»</li>
+              <li>Boniato al horno con stracciatella de burrata y avellanas</li>
+              <li>Vieiras a la plancha</li>
+              <li>Tataki de atún</li>
+            </ul>
+          </article>
+
+          <!-- 3. Propuestas Verdes -->
+          <article class="cat reveal" id="cat-verdes">
+            <div class="cat-head">
+              <h2>Propuestas verdes</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Ensalada verde de temporada</li>
+              <li>Tomate en diferentes texturas con burrata cremosa</li>
+              <li>Ensalada de queso de cabra y frutos rojos</li>
+              <li>Ensaladilla rusa con gamba y chips vegetales</li>
+              <li>Coca de escalivada con cebolla caramelizada</li>
+            </ul>
+          </article>
+
+          <!-- 7. Toque Dulce -->
+          <article class="cat reveal" id="cat-dulce">
+            <div class="cat-head">
+              <h2>Toque dulce</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Pastel de queso cremoso</li>
+              <li>Pastel de queso con dulce de leche</li>
+              <li>Pastel de queso de pistacho siciliano</li>
+              <li>Coulant de chocolate casero con helado de vainilla</li>
+              <li>Tiramisú de Nutella</li>
+              <li>Milhojas «La Seda»</li>
+              <li>Yuzu Pie</li>
+              <li>Torrija de leche merengada con espuma de crema catalana</li>
+              <li>Selección de helados</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="menu-col">
+
+          <!-- 4. Tapas para Compartir -->
+          <article class="cat reveal" id="cat-tapas">
+            <div class="cat-head">
+              <h2>Tapas para compartir</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Bravas «La Seda» con emulsión de ñora</li>
+              <li>Patatas con pulled pork y salsa de queso</li>
+              <li>Patatas con huevo poché, trufa y jamón ibérico</li>
+              <li>Torreznos caseros con mayonesa de Sriracha</li>
+              <li>Croquetas caseras de carrillera 100%</li>
+              <li>Croquetas cremosas de jamón ibérico</li>
+              <li>Calamares a la andaluza con mayo de yuzu</li>
+              <li>Mini burger de ternera madurada, queso brie y salsa Emmy</li>
+              <li>Gyozas caseras</li>
+              <li>Dedos de pollo con salsa coreana</li>
+              <li>Cazón en adobo a la andaluza con mayonesa japonesa</li>
+              <li>Chips de berenjena con miel trufada</li>
+              <li>Boquerones fritos con emulsión asiática</li>
+              <li>Nachos con pulled pork, guacamole y pico de gallo</li>
+              <li>Torpedos de gambas con salsa coreana</li>
+            </ul>
+          </article>
+
+          <!-- 5. Carnes -->
+          <article class="cat reveal" id="cat-carnes">
+            <div class="cat-head">
+              <h2>Carnes</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Entrecot de vaca madurada 60 días</li>
+              <li>Secreto ibérico con guarnición de patatas</li>
+              <li>Lagartillo ibérico</li>
+              <li>Pluma ibérica a la brasa</li>
+              <li>Magret de pato francés</li>
+              <li>Carrillera de Black Angus a baja temperatura</li>
+              <li>Rabo de buey estofado a baja temperatura</li>
+              <li>Costillar glaseado «La Seda»</li>
+              <li>Fricandó de ternera</li>
+              <li>Terrina de cordero</li>
+              <li>Chuletón de vaca madurada</li>
+            </ul>
+          </article>
+
+          <!-- 6. Mar -->
+          <article class="cat reveal" id="cat-mar">
+            <div class="cat-head">
+              <h2>Mar</h2>
+              <div class="cat-illus" aria-hidden="true">Ilustración</div>
+            </div>
+            <ul class="cat-list">
+              <li>Salmón a la plancha con espárragos</li>
+              <li>Pulpo a la brasa con parmentier y aceite de «La Vera»</li>
+              <li>Bacalao con alioli gratinado y samfaina</li>
+              <li>Chuletón de rodaballo a la donostiarra con yuzu</li>
+              <li>Suquet de rape y marisco</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </div>
+
+      <!-- Note + CTA -->
+      <div class="carta-foot reveal">
+        <p>Carta sujeta a cambios estacionales. Consulta disponibilidad y alérgenos al equipo de sala.</p>
+        <p>Precios disponibles en el restaurante.</p>
+        <div class="foot-cta">
+          <a class="btn btn-gold btn-lg" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">
+            Reservar mesa
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="footer-brand">La Seda</div>
+          <p class="footer-brand-sub">Cocina de autor entre Oriente y Mediterráneo.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p>Carrer de Joan Prim, 5–7<br>08401 Granollers, Barcelona</p>
+          <a href="tel:+34604869582">+34 604 86 95 82</a>
+          <a href="mailto:hola@laseda.cat">hola@laseda.cat</a>
+        </div>
+        <div class="footer-col">
+          <h4>Horario</h4>
+          <p>Lun – Jue, Dom<br>13:00 – 16:00 · 19:30 – 23:30</p>
+          <p style="margin-top:0.75rem;">Vie – Sáb<br>13:00 – 00:00 (continuo)</p>
+        </div>
+        <div class="footer-col">
+          <h4>Síguenos</h4>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://wa.me/34604869582" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4s-.2-.2-.5-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.4c1.5.8 3.2 1.3 5 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 La Seda Granollers</span>
+        <div class="legal">
+          <a href="#">Aviso legal</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky reserve -->
+  <a class="sticky-reserve" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">Reservar mesa</a>
+
+  <script src="main.js"></script>
+</body>
+</html>

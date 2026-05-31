@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Seda Granollers · Restaurante de autor</title>
+  <meta name="description" content="Restaurante La Seda en Granollers. Cocina de autor que fusiona Oriente y Mediterráneo. Carrer Joan Prim, 5-7. Reservas por WhatsApp." />
+  <meta property="og:title" content="La Seda Granollers · Restaurante de autor" />
+  <meta property="og:description" content="Cocina de autor entre Oriente y Mediterráneo. Carrer Joan Prim, 5-7, Granollers. Reservas por WhatsApp." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="es_ES" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-screen-label="01 Inicio">
+
+  <!-- NAV -->
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container">
+      <a href="index.html" class="nav-brand">La Seda</a>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#concepto">El restaurante</a></li>
+        <li><a href="#carta">Carta</a></li>
+        <li><a href="#info">Ubicación</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a class="nav-cta" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">Reservar</a>
+      <button class="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#inicio">Inicio</a>
+    <a href="#concepto">El restaurante</a>
+    <a href="#carta">Carta</a>
+    <a href="#info">Ubicación</a>
+    <a href="contacto.html">Contacto</a>
+    <a class="btn btn-gold" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">Reservar</a>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero" id="inicio">
+    <div class="hero-bg" style="background-image:url('images/hero.png');"></div>
+    <div class="hero-content">
+      <div class="hero-label">Restaurante · Granollers</div>
+      <h1 class="hero-title">La Seda</h1>
+      <p class="hero-subtitle" style="width: 0px; height: 0px">
+</p>
+      <div class="hero-actions">
+        <a class="btn btn-outline-light" href="carta.html">Ver carta</a>
+        <a class="btn btn-gold" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">
+          Reservar mesa
+        </a>
+      </div>
+    </div>
+    <a class="scroll-indicator" href="#concepto" aria-label="Desplazarse">
+      <span>Descubrir</span>
+      <span class="line"></span>
+    </a>
+  </header>
+
+  <!-- CONCEPTO -->
+  <section class="section" id="concepto">
+    <div class="container">
+      <div class="split">
+        <div class="split-text reveal">
+          <span class="label label-gold">El restaurante</span>
+          <h2 class="h2">Un viaje en cada plato.</h2>
+          <p class="body">
+            En La Seda, los sabores de Asia y del Mediterráneo se encuentran en una propuesta cambiante, marcada por el producto de temporada y una técnica cuidada. Un viaje íntimo, en un espacio pensado para el detalle.
+          </p>
+          <p class="body" style="margin-top:1.25rem;">
+            Una mesa pequeña, una carta breve, una conversación larga. La cocina —abierta a la sala— se mueve entre el wok y la brasa, entre el dashi y el aceite de oliva. Sin fronteras, sin ruido.
+          </p>
+        </div>
+        <div class="split-img reveal delay-1">
+          <div class="placeholder" role="img" aria-label="Imagen pendiente — vertical editorial"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section section-alt" aria-label="Galería">
+    <div class="container">
+      <div class="gallery">
+        <figure class="gallery-item gi-1 reveal"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+        <figure class="gallery-item gi-2 reveal delay-1"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+        <figure class="gallery-item gi-3 reveal delay-2"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+        <figure class="gallery-item gi-4 reveal"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+        <figure class="gallery-item gi-5 reveal delay-1"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+        <figure class="gallery-item gi-6 reveal delay-2"><div class="placeholder" role="img" aria-label="Imagen pendiente"></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTA PREVIEW -->
+  <section class="section" id="carta">
+    <div class="container">
+      <div class="menu-head">
+        <div class="reveal">
+          <span class="label label-gold">La carta</span>
+          <h2 class="h2">Una propuesta cambiante, marcada por la estación.</h2>
+        </div>
+        <p class="menu-head-meta reveal delay-1">
+          Una selección breve que cambia con el mercado.<br>
+          Pequeña muestra de lo que servimos esta temporada.
+        </p>
+      </div>
+
+      <div class="dishes">
+        <article class="dish reveal">
+          <h3 class="dish-name">Tartar de atún rojo con sésamo negro y ponzu de cítricos</h3>
+          <p class="dish-desc">Atún de almadraba marinado al instante, fondo cítrico y crujiente asiático.</p>
+        </article>
+        <article class="dish reveal delay-1">
+          <h3 class="dish-name">Arroz cremoso de gambas y miso blanco</h3>
+          <p class="dish-desc">Bomba seleccionada, caldo umami y matices ahumados.</p>
+        </article>
+        <article class="dish reveal delay-1">
+          <h3 class="dish-name">Cochinillo lacado con hoisin y boniato</h3>
+          <p class="dish-desc">Cocción larga, piel crujiente y dulzor especiado.</p>
+        </article>
+        <article class="dish reveal delay-2">
+          <h3 class="dish-name">Mochi tibio de chocolate y aceite de oliva virgen</h3>
+          <p class="dish-desc">Pasta de arroz japonesa con corazón fundido y toque mediterráneo.</p>
+        </article>
+      </div>
+
+      <div class="menu-footer-cta reveal">
+        <a class="btn btn-outline" href="carta.html">Ver carta completa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO -->
+  <section class="section section-alt" id="info">
+    <div class="container">
+      <div class="info-grid">
+        <div class="info-block reveal">
+          <span class="label label-gold">Horario</span>
+          <h3>Servicio diario</h3>
+          <div class="info-row"><span>Lun – Jue</span><span>13:00 – 16:00 · 19:30 – 23:30</span></div>
+          <div class="info-row"><span>Vie – Sáb</span><span>13:00 – 00:00 (continuo)</span></div>
+          <div class="info-row"><span>Domingo</span><span>13:00 – 16:00 · 19:30 – 23:30</span></div>
+        </div>
+        <div class="info-block reveal delay-1">
+          <span class="label label-gold">Ubicación</span>
+          <h3>Cómo encontrarnos</h3>
+          <p class="info-addr">
+            Carrer de Joan Prim, 5–7<br>
+            08401 Granollers, Barcelona
+          </p>
+          <p class="info-tel">
+            <a href="tel:+34604869582">+34 604 86 95 82</a>
+          </p>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          title="Mapa La Seda Granollers"
+          src="https://www.google.com/maps?q=Carrer+de+Joan+Prim+5+Granollers&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="reservar">
+    <div class="container reveal">
+      <h2>Reserva tu mesa.</h2>
+      <p>Recomendamos reservar con antelación, especialmente fines de semana.</p>
+      <a class="btn btn-gold btn-lg" href="https://reserve.dish.co/343833" target="_blank" rel="noopener">
+        Reservar mesa
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="footer-brand">La Seda</div>
+          <p class="footer-brand-sub">Cocina de autor entre Oriente y Mediterráneo.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p>Carrer de Joan Prim, 5–7<br>08401 Granollers, Barcelona</p>
+          <a href="tel:+34604869582">+34 604 86 95 82</a>
+          <a href="mailto:hola@laseda.cat">hola@laseda.cat</a>
+        </div>
+        <div class="footer-col">
+          <h4>Horario</h4>
+          <p>Lun – Jue, Dom<br>13:00 – 16:00 · 19:30 – 23:30</p>
+          <p style="margin-top:0.75rem;">Vie – Sáb<br>13:00 – 00:00 (continuo)</p>
+        </div>
+        <div class="footer-col">
+          <h4>Síguenos</h4>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://wa.me/34604869582" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-1.6-.8-2.6-1.4-3.7-3.2-.3-.5.3-.5.8-1.5.1-.2 0-.3 0-.5s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4s-.2-.2-.5-.3M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.4c1.5.8 3.2 1.3 5 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 La Seda Granollers</span>
+        <div class="legal">
+          <a href="#">Aviso legal</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
